@@ -12,7 +12,7 @@ A first-time Mac owner watches a setup video, pauses it, searches for the right 
 
 Mac Preview asks the user to do the same everyday task twice, choose the behavior they prefer and leave with a record of their choices. A single successful session is a good outcome. The product does not need daily use.
 
-**Primary users** are first-time Mac owners and people moving from Windows. Returning owners can skip onboarding and browse the catalog. Someone setting up a replacement Mac can reuse exported choices.
+**Primary users** are first-time Mac owners and people moving from Windows. Returning owners can skip onboarding and browse the catalog.
 
 **Biggest uncertainty.** A good tutorial is easier to open than a downloaded app. Interest in setup videos does not establish willingness to install software. The first release must demonstrate a benefit a viewer can feel, with few permission prompts and an obvious way back.
 
@@ -28,7 +28,7 @@ Published product documentation establishes substantial overlap. These compariso
 | [Tweakd](https://tweakd.app/) | Guided recommendations, presets and verification | Use answers to order experiments. Never silently apply a preset. |
 | [Saiki](https://trysaiki.com/docs/macos-tweaks.html) | Records previous values and identifies restart requirements | Treat restoration to the actual prior state as a basic product requirement. |
 
-The proposition to test is the combination of source-backed suggestions, hands-on comparison, an individual keep or revert decision and portable results. No claim of exclusivity.
+The proposition to test is the combination of source-backed suggestions, hands-on comparison and an individual keep or revert decision. No claim of exclusivity.
 
 ## First experience
 
@@ -37,7 +37,7 @@ The proposition to test is the combination of source-backed suggestions, hands-o
 3. **Try the current behavior.** Use harmless sample content. If the suggested choice is already active, offer to keep it unchanged or explicitly try the alternative.
 4. **Try the alternative.** Explain the exact change and obtain consent first. Repeat the same task under comparable conditions. Label system-wide effects before starting. Avoid changing unrelated preferences.
 5. **Decide.** Offer Keep, Go Back and Skip. Go Back restores the original. Skip before a trial leaves the system alone. Skip during a trial restores first. Wait for the decision before advancing.
-6. **Finish.** Summarize kept, unchanged, restored, skipped and unresolved items. Provide individual undo instructions, a local history and an optional export. Never report a visible effect that neither the app nor the user observed.
+6. **Finish.** Summarize kept, unchanged, restored, skipped and unresolved items. Provide individual undo instructions and a local history. Never report a visible effect that neither the app nor the user observed.
 
 **Example.** “Try moving this window by its title bar. Now let’s try with three fingers, without pressing down.” After the second attempt, ask “Which felt easier?” Let the user repeat either trial. Explain any impact on other gestures before they keep the change.
 
@@ -79,11 +79,11 @@ Before publishing a ranking, expand the sample toward 30 independent YouTube gui
 
 Publish the evidence table and limitations in the future repository. Show direction, denominator, source mix and review date on each card. Rank explicit recommendations by distinct supporting sources and show disagreement alongside the rank. Reserve “most recommended in our sample” for an actual published ranking. Until then use “worth trying.” Preferences remain subjective. The owner's My Mac profile is never the public default.
 
-## Portability and privacy
+## Privacy
 
 Keep choices and undo history on the device. No telemetry, account, cloud sync or automatic screenshot collection. Give users control over deleting history after resolving any active trial. Core experiments work offline.
 
-Define the shared format with My Mac before implementation. Version 1 carries stable preference IDs and typed desired values only. Export explicitly selected, confirmed choices. Exclude original machine state, private paths, identifiers, captures, arbitrary commands and app installations. Represent standard destinations symbolically and leave custom locations for manual selection. Preview imports, report unknown IDs, skip incompatible settings and reject invalid data or unsupported versions before writing. Test both projects with identical valid and invalid examples. Mac Preview must work without My Mac.
+**Deferred: export and import.** Exporting and importing preferences, including a file format shared with My Mac, is not part of the prototype or first release. If it is taken up later, these privacy rules still apply: include only explicitly selected, confirmed choices, and exclude original machine state, private paths, identifiers, captures, arbitrary commands and app installations. Mac Preview must work without My Mac.
 
 ## Validation and release decisions
 
@@ -101,7 +101,7 @@ This small pilot informs the next design decision. It cannot estimate market dem
 
 **Distribution.** Start with GitHub Releases. Budget for Developer ID signing, hardened runtime, notarization and stapling following [Apple's distribution guidance](https://developer.apple.com/macos/distribution/). Test a downloaded build on a clean Mac with Gatekeeper enabled. Publish the tested macOS and hardware matrix plus known limitations. No security bypass instructions.
 
-**Later.** Expand the native catalog after the pilot. Add optional agent and Skydive-compatible walkthroughs using the same evidence and consent rules. Consider a website after the local product proves useful. Third-party application recommendations, installers, system cleanup, performance tuning and security changes are outside version 1.
+**Later.** Expand the native catalog after the pilot. Preference export and import are deferred, as described under Privacy. Add optional agent and Skydive-compatible walkthroughs using the same evidence and consent rules. Consider a website after the local product proves useful. Third-party application recommendations, installers, system cleanup, performance tuning and security changes are outside version 1.
 
 ## Origin story for the future README
 
